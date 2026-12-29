@@ -1,2 +1,11 @@
-STATUS=PENDING
+STATUS=OK
 VERSION=2.1.434+2437
+SIZE=388096330
+SHA256=00f8fb0176e75da4d29ec1be8e6905e159ff56b26a8560c7d59f9bfe2e5ef76e
+URL=<html>
+<head><title>500 Internal Server Error</title></head>
+<body>
+<center><h1>500 Internal Server Error</h1></center>
+<hr><center>nginx/1.30.7</center>
+</body>
+</html>
